@@ -1,3 +1,5 @@
+> **This project is broken and will not receive any further updates.**
+
 [![](https://img.shields.io/pypi/status/vimeodownload.py)](https://pypi.org/project/vimeodownload.py/) [![](https://img.shields.io/pypi/v/vimeodownload.py)](https://pypi.org/project/vimeodownload.py/)  [![](https://img.shields.io/pypi/pyversions/vimeodownload.py)](https://pypi.org/project/vimeodownload.py/) [![](https://img.shields.io/pypi/l/vimeodownload.py)](https://pypi.org/project/vimeodownload.py/)
 
 
